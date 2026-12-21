@@ -359,7 +359,22 @@
                 <p class="text-xs text-emerald-100/90 leading-relaxed mb-4">
                   Get student suburb alerts, MyWay+ updates, and winter survival checklists delivered before semester starts.
                 </p>
-                <form id="newsletter-form" onsubmit="handleNewsletter(event)" class="space-y-2.5">
+
+                <form action="https://api.web3forms.com/submit" method="POST" id="newsletter-form" class="space-y-2.5">
+  <input type="hidden" name="access_key" value="42b069f7-0c9e-4d37-a073-8e468dc5e896" />
+  <input type="hidden" name="subject" value="New Subscriber - Moving to Canberra" />
+  <input type="hidden" name="from_name" value="Moving to Canberra Blog" />
+  <input
+    type="email"
+    name="email"
+    required
+    placeholder="your.email@example.com"
+    class="w-full px-3.5 py-2.5 rounded-xl text-sm text-ink bg-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-accent"
+  />
+  <button type="submit" class="w-full px-4 py-2.5 rounded-xl text-sm font-bold bg-accent hover:bg-accent-hover text-white transition-colors">
+    Subscribe Free
+  </button>
+</form><form id="newsletter-form" onsubmit="handleNewsletter(event)" class="space-y-2.5">
                   <input
                     type="email"
                     id="newsletter-email"
