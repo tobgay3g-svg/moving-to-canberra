@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moving to Canberra — International Student & Newcomer Guide (2027)</title>
+  <meta name="description" content="Practical, independent guides for international students and newcomers moving to Canberra, ACT. ANU, UC, CIT suburbs, part-time jobs, MyWay+ transport, winter tips, and realistic cost of living." />
+  <meta name="keywords" content="moving to Canberra, international students Canberra, ANU housing, University of Canberra suburbs, CIT Canberra, MyWay+, Canberra cost of living, part-time jobs Canberra" />
+  <meta name="author" content="Moving to Canberra Editorial" />
+
+  <!-- Open Graph SEO Tags -->
+  <meta property="og:title" content="Moving to Canberra — The Practical International Student Guide" />
+  <meta property="og:description" content="Everything international students and newcomers need to know about moving to Canberra: suburbs, MyWay+, part-time jobs, cost of living, and surviving winter." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_AU" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#1B4332', // Deep eucalyptus / forest green
+              hover: '#143326',
+              light: '#E8F3EE',
+              muted: '#2D6A4F'
+            },
+            accent: {
+              DEFAULT: '#D97706', // Warm ochre / terracotta
+              hover: '#B45309',
+              light: '#FEF3C7'
+            },
+            canvas: '#FAFAFA',  // Crisp off-white background
+            ink: '#1F2937',     // Slate charcoal body text
+            border: '#E5E7EB'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAFAFA;
+      color: #1F2937;
+    }
+
+    /* Editorial long-form typography */
+    .article-body h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #1B4332;
+      margin-top: 2.25rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+    }
+    .article-body h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #1F2937;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .article-body p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #374151;
+      margin-bottom: 1.25rem;
+    }
+    .article-body ul, .article-body ol {
+      padding-left: 1.4rem;
+      margin-bottom: 1.5rem;
+      color: #374151;
+    }
+    .article-body ul { list-style-type: disc; }
+    .article-body ol { list-style-type: decimal; }
+    .article-body li {
+      font-size: 1.02rem;
+      line-height: 1.75;
+      margin-bottom: 0.5rem;
+    }
+    .article-body strong {
+      color: #111827;
+      font-weight: 600;
+    }
+    .article-body table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.94rem;
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 0.75rem;
+      overflow: hidden;
+    }
+    .article-body th {
+      background-color: #1B4332;
+      color: #FFFFFF;
+      text-align: left;
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+    }
+    .article-body td {
+      padding: 0.75rem 1rem;
+      border-top: 1px solid #E5E7EB;
+      color: #374151;
+    }
+    .article-body tr:nth-child(even) td {
+      background-color: #F9FAFB;
+    }
+
+    /* Subtle AdSense placeholder pattern */
+    .ad-slot {
+      background-color: #F3F4F6;
+      background-image: repeating-linear-gradient(
+        -45deg,
+        #F3F4F6,
+        #F3F4F6 10px,
+        #ECEEF2 10px,
+        #ECEEF2 20px
+      );
+      border: 1.5px dashed #CBD5E1;
+    }
+
+    /* SPA View transitions */
+    .view-section { display: none; }
+    .view-section.active {
+      display: block;
+      animation: fadeUp 0.28s ease-out;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased flex flex-col min-h-screen">
+
+  <!-- ===================== STICKY HEADER ===================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+
+        <!-- Brand Wordmark -->
+        <button onclick="navigateTo('home')" class="flex items-center gap-3 text-left group focus:outline-none" aria-label="Moving to Canberra Home">
+          <div class="w-10 h-10 rounded-xl bg-brand flex items-center justify-center text-white shrink-0 shadow-sm group-hover:bg-brand-hover transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+            </svg>
+          </div>
+          <div>
+            <div class="font-display text-lg md:text-xl font-extrabold tracking-tight text-ink leading-tight">
+              Moving to <span class="text-brand">Canberra</span>
+            </div>
+            <div class="text-[11px] font-medium text-accent tracking-wide uppercase">Student &amp; Newcomer Guide</div>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-brand bg-brand-light transition-colors">Home</button>
+          <button onclick="filterFromNav('Suburbs & Housing')" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-ink/80 hover:text-brand hover:bg-gray-100 transition-colors">Suburbs</button>
+          <button onclick="filterFromNav('Student Life')" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-ink/80 hover:text-brand hover:bg-gray-100 transition-colors">Student Life</button>
+          <button onclick="filterFromNav('Cost & Jobs')" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-ink/80 hover:text-brand hover:bg-gray-100 transition-colors">Cost &amp; Jobs</button>
+          <button onclick="filterFromNav('First Week Essentials')" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-ink/80 hover:text-brand hover:bg-gray-100 transition-colors">First Week</button>
+          <span class="h-4 w-px bg-border mx-1.5"></span>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-ink/80 hover:text-brand hover:bg-gray-100 transition-colors">About</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-ink/80 hover:text-brand hover:bg-gray-100 transition-colors">Contact</button>
+          <button onclick="navigateTo('privacy')" data-nav="privacy" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-ink/80 hover:text-brand hover:bg-gray-100 transition-colors">Privacy</button>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-ink hover:bg-gray-100 focus:outline-none" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-border bg-white px-4 py-3 space-y-1 shadow-md">
+      <button onclick="navigateTo('home'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold text-brand bg-brand-light">Home</button>
+      <button onclick="filterFromNav('Suburbs & Housing'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-gray-100">Suburbs</button>
+      <button onclick="filterFromNav('Student Life'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-gray-100">Student Life</button>
+      <button onclick="filterFromNav('Cost & Jobs'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-gray-100">Cost &amp; Jobs</button>
+      <button onclick="filterFromNav('First Week Essentials'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-gray-100">First Week</button>
+      <div class="border-t border-border my-2 pt-2">
+        <button onclick="navigateTo('about'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-gray-100">About</button>
+        <button onclick="navigateTo('contact'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-gray-100">Contact</button>
+        <button onclick="navigateTo('privacy'); toggleMobileMenu(false)" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-gray-100">Privacy Policy</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main class="flex-grow">
+
+    <!-- ==================== VIEW 1: HOME ==================== -->
+    <div id="view-home" class="view-section active">
+
+      <!-- Hero / Featured Flagship Guide -->
+      <section class="bg-white border-b border-border py-8 md:py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-brand/10 bg-gradient-to-br from-brand via-[#23533E] to-[#122D21] text-white grid grid-cols-1 lg:grid-cols-12 relative">
+
+            <!-- Subtle geometric background decoration -->
+            <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-accent/15 blur-3xl"></div>
+            <div class="pointer-events-none absolute -bottom-24 left-1/3 w-72 h-72 rounded-full bg-white/5 blur-2xl"></div>
+
+            <!-- Hero Copy -->
+            <div class="lg:col-span-7 p-6 sm:p-10 lg:p-12 relative z-10 flex flex-col justify-center">
+              <div class="flex flex-wrap items-center gap-3 mb-4">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-accent text-white shadow-sm">
+                  Featured Guide
+                </span>
+                <span class="text-xs font-medium text-emerald-100/90">By Moving to Canberra Editorial</span>
+                <span class="text-xs text-emerald-200/70">&bull;</span>
+                <span class="text-xs font-medium text-emerald-100/90">9 min read</span>
+              </div>
+
+              <h1 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight mb-4">
+                The Complete International Student Guide to Moving to Canberra (2027 Edition)
+              </h1>
+
+              <p class="text-base text-emerald-50/90 leading-relaxed mb-7 max-w-2xl">
+                Starting at ANU, University of Canberra, CIT, or UNSW Canberra? Here is everything you need before your flight lands—choosing the right suburb, setting up MyWay+, finding part-time work, and preparing for your first sub-zero winter.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3">
+                <button onclick="openArticle('complete-student-guide-2027')" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-accent hover:bg-accent-hover transition-colors shadow-md">
+                  Read Guide
+                  <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </button>
+                <button onclick="filterFromNav('First Week Essentials')" class="inline-flex items-center justify-center px-5 py-3.5 rounded-xl text-sm font-semibold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-colors">
+                  First Week Checklist
+                </button>
+              </div>
+            </div>
+
+            <!-- Hero Visual / Crisp Geometric Illustration -->
+            <div class="lg:col-span-5 relative flex items-center justify-center p-8 lg:p-10 bg-black/10 border-t lg:border-t-0 lg:border-l border-white/10">
+              <div class="w-full max-w-sm bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 shadow-xl">
+                <div class="flex items-center justify-between mb-4">
+                  <span class="text-xs font-bold uppercase tracking-wider text-accent-light">Quick Campus Snapshot</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-white/15 text-white">ACT, Australia</span>
+                </div>
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-center justify-between bg-white/10 rounded-xl px-4 py-2.5">
+                    <span class="font-semibold">ANU</span>
+                    <span class="text-emerald-100 text-xs">Acton &bull; Inner North</span>
+                  </div>
+                  <div class="flex items-center justify-between bg-white/10 rounded-xl px-4 py-2.5">
+                    <span class="font-semibold">UC (University of Canberra)</span>
+                    <span class="text-emerald-100 text-xs">Bruce &bull; Belconnen</span>
+                  </div>
+                  <div class="flex items-center justify-between bg-white/10 rounded-xl px-4 py-2.5">
+                    <span class="font-semibold">CIT</span>
+                    <span class="text-emerald-100 text-xs">Reid, Bruce &amp; Fyshwick</span>
+                  </div>
+                  <div class="flex items-center justify-between bg-white/10 rounded-xl px-4 py-2.5">
+                    <span class="font-semibold">UNSW Canberra</span>
+                    <span class="text-emerald-100 text-xs">Campbell &bull; City</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Horizontal Leaderboard AdSense Placeholder -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+        <div class="ad-slot rounded-xl p-4 text-center min-h-[96px] flex flex-col items-center justify-center">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-gray-500 mb-1">Advertisement</span>
+          <span class="text-xs font-medium text-gray-600">Leaderboard Banner Ad Slot (728&times;90 / Responsive)</span>
+        </div>
+      </section>
+
+      <!-- Main 2-Column Content Area -->
+      <section id="articles-anchor" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+
+          <!-- Left Column: Filterable Article Grid -->
+          <div class="lg:col-span-8">
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 pb-5 border-b border-border mb-6">
+              <div>
+                <h2 class="font-display text-2xl font-bold text-ink">Latest Guides &amp; Resources</h2>
+                <p class="text-sm text-gray-500 mt-1">Independent, practical advice for international students and newcomers.</p>
+              </div>
+              <span id="article-count" class="text-xs font-semibold text-brand bg-brand-light px-3 py-1 rounded-full self-start sm:self-auto">6 Articles</span>
+            </div>
+
+            <!-- Interactive Category Filter Pills -->
+            <div id="category-filters" class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Filter articles by category">
+              <button onclick="filterArticles('All')" data-cat="All" class="cat-tab px-4 py-2 rounded-full text-sm font-semibold bg-brand text-white shadow-sm transition-colors">All</button>
+              <button onclick="filterArticles('Student Life')" data-cat="Student Life" class="cat-tab px-4 py-2 rounded-full text-sm font-medium bg-white border border-border text-ink hover:border-brand/40 hover:text-brand transition-colors">Student Life</button>
+              <button onclick="filterArticles('Suburbs & Housing')" data-cat="Suburbs & Housing" class="cat-tab px-4 py-2 rounded-full text-sm font-medium bg-white border border-border text-ink hover:border-brand/40 hover:text-brand transition-colors">Suburbs &amp; Housing</button>
+              <button onclick="filterArticles('Cost & Jobs')" data-cat="Cost & Jobs" class="cat-tab px-4 py-2 rounded-full text-sm font-medium bg-white border border-border text-ink hover:border-brand/40 hover:text-brand transition-colors">Cost &amp; Jobs</button>
+              <button onclick="filterArticles('First Week Essentials')" data-cat="First Week Essentials" class="cat-tab px-4 py-2 rounded-full text-sm font-medium bg-white border border-border text-ink hover:border-brand/40 hover:text-brand transition-colors">First Week Essentials</button>
+            </div>
+
+            <!-- Articles Grid Container -->
+            <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+          </div>
+
+          <!-- Right Column: Sticky Sidebar -->
+          <aside class="lg:col-span-4 space-y-6">
+            <div class="lg:sticky lg:top-24 space-y-6">
+
+              <!-- Quick "Start Here" Student Box -->
+              <div class="bg-white border border-border rounded-2xl p-6 shadow-sm">
+                <div class="flex items-center gap-2 mb-3">
+                  <span class="w-2.5 h-2.5 rounded-full bg-accent"></span>
+                  <h3 class="font-display text-base font-bold text-ink">Start Here: Quick Campus Tips</h3>
+                </div>
+                <p class="text-xs text-gray-500 mb-4 leading-relaxed">
+                  Where you study determines the easiest suburbs and bus routes to pick:
+                </p>
+                <div class="space-y-3 text-sm">
+                  <div class="p-3 rounded-xl bg-brand-light/70 border border-brand/10">
+                    <div class="font-bold text-brand text-xs uppercase tracking-wide">ANU Students</div>
+                    <p class="text-xs text-gray-700 mt-0.5">Look at Acton, Turner, Braddon, or anywhere on the Light Rail corridor for an easy walk or tram ride.</p>
+                  </div>
+                  <div class="p-3 rounded-xl bg-brand-light/70 border border-brand/10">
+                    <div class="font-bold text-brand text-xs uppercase tracking-wide">UC (University of Canberra)</div>
+                    <p class="text-xs text-gray-700 mt-0.5">Bruce, Belconnen Town Centre, and Kaleen offer short walks or frequent R2/R4 Rapid bus links.</p>
+                  </div>
+                  <div class="p-3 rounded-xl bg-brand-light/70 border border-brand/10">
+                    <div class="font-bold text-brand text-xs uppercase tracking-wide">CIT Students</div>
+                    <p class="text-xs text-gray-700 mt-0.5">Check your campus first—Reid is next to Civic, while Bruce sits right beside Belconnen and UC.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Newsletter Signup Form -->
+              <div class="bg-brand text-white rounded-2xl p-6 shadow-sm">
+                <h3 class="font-display text-base font-bold mb-1.5">Free Arrival Updates</h3>
+                <p class="text-xs text-emerald-100/90 leading-relaxed mb-4">
+                  Get student suburb alerts, MyWay+ updates, and winter survival checklists delivered before semester starts.
+                </p>
+                <form id="newsletter-form" onsubmit="handleNewsletter(event)" class="space-y-2.5">
+                  <input
+                    type="email"
+                    id="newsletter-email"
+                    required
+                    placeholder="your.email@example.com"
+                    class="w-full px-3.5 py-2.5 rounded-xl text-sm text-ink bg-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-accent"
+                  />
+                  <button type="submit" class="w-full px-4 py-2.5 rounded-xl text-sm font-bold bg-accent hover:bg-accent-hover text-white transition-colors">
+                    Subscribe Free
+                  </button>
+                </form>
+                <p id="newsletter-msg" class="hidden mt-3 text-xs font-medium bg-white/15 border border-white/25 rounded-lg p-2.5 text-white">
+                  You're subscribed! Watch your inbox for our next Canberra student guide.
+                </p>
+              </div>
+
+              <!-- Sticky AdSense 300x250 Rectangle Placeholder -->
+              <div class="ad-slot rounded-2xl p-6 text-center min-h-[250px] flex flex-col items-center justify-center">
+                <span class="text-[10px] font-bold uppercase tracking-widest text-gray-500 mb-2">Advertisement</span>
+                <span class="text-xs font-semibold text-gray-600">Sidebar Rectangle Ad Slot</span>
+                <span class="text-[11px] text-gray-500 mt-1">(300&times;250 / Responsive)</span>
+              </div>
+
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== VIEW 2: ARTICLE READER ==================== -->
+    <div id="view-article" class="view-section">
+      <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+        <!-- Back & Breadcrumbs -->
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <button onclick="navigateTo('home')" class="inline-flex items-center text-sm font-semibold text-brand hover:text-brand-hover transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+            </svg>
+            Back to Articles
+          </button>
+          <nav id="article-breadcrumbs" class="text-xs text-gray-500" aria-label="Breadcrumb"></nav>
+        </div>
+
+        <!-- Article Header -->
+        <header class="mb-8">
+          <span id="article-category" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-brand-light text-brand mb-4"></span>
+          <h1 id="article-title" class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-ink leading-tight mb-4"></h1>
+          <p id="article-excerpt" class="text-lg text-gray-600 leading-relaxed mb-5"></p>
+          <div class="flex flex-wrap items-center gap-3 text-xs font-medium text-gray-500 pb-6 border-b border-border">
+            <span>By <strong class="text-ink">Moving to Canberra Editorial</strong></span>
+            <span>&bull;</span>
+            <span id="article-date"></span>
+            <span>&bull;</span>
+            <span id="article-readtime"></span>
+          </div>
+        </header>
+
+        <!-- SVG Article Banner -->
+        <div id="article-hero-art" class="rounded-2xl overflow-hidden border border-border mb-10 shadow-sm"></div>
+
+        <!-- Article Body Content -->
+        <div id="article-content" class="article-body max-w-3xl mx-auto"></div>
+
+        <!-- Related Articles -->
+        <div class="mt-14 pt-10 border-t border-border">
+          <h2 class="font-display text-xl font-bold text-ink mb-6">Related Canberra Guides</h2>
+          <div id="related-articles" class="grid grid-cols-1 sm:grid-cols-2 gap-5"></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- ==================== VIEW 3: ABOUT ==================== -->
+    <div id="view-about" class="view-section">
+      <section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <button onclick="navigateTo('home')" class="inline-flex items-center text-sm font-semibold text-brand hover:text-brand-hover mb-6">&larr; Back to Home</button>
+        <span class="block text-xs font-bold uppercase tracking-wider text-accent mb-2">About Us</span>
+        <h1 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-ink mb-6">Written by Canberra Locals for Newcomers &amp; International Students</h1>
+
+        <div class="article-body">
+          <p>
+            <strong>Moving to Canberra</strong> is an independent blog created to help international students—especially those heading to <strong>ANU, the University of Canberra (UC), CIT, and UNSW Canberra</strong>—as well as families and professionals settle smoothly into the Australian Capital Territory.
+          </p>
+          <p>
+            Moving to a new country or territory can be overwhelming when key details are scattered across dozens of government portals, outdated forums, and housing sites. We cut through the noise with honest, practical guides written in plain English.
+          </p>
+          <h2>Our Editorial Mission</h2>
+          <ul>
+            <li><strong>Student-First Clarity:</strong> We break down MyWay+ concession fares, student work rights, TFN/RSA basics, and realistic sharehouse budgets.</li>
+            <li><strong>Balanced Suburb Advice:</strong> We compare commute times, winter heating, and everyday convenience across Acton, Civic, Belconnen, Bruce, Gungahlin, and beyond.</li>
+            <li><strong>Ad-Supported &amp; Free:</strong> Moving to Canberra uses display advertising (such as Google AdSense) to keep all our guides completely free to read.</li>
+          </ul>
+          <div class="bg-accent-light/60 border-l-4 border-accent rounded-r-xl p-5 my-6">
+            <p class="!mb-0 text-sm text-ink">
+              <strong>Editorial Note:</strong> We are not registered migration agents. Always verify visa conditions, work-hour limits, and regulatory fees on official <em>Department of Home Affairs</em> and <em>ACT Government</em> websites.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== VIEW 4: CONTACT ==================== -->
+    <div id="view-contact" class="view-section">
+      <section class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <button onclick="navigateTo('home')" class="inline-flex items-center text-sm font-semibold text-brand hover:text-brand-hover mb-6">&larr; Back to Home</button>
+        <span class="block text-xs font-bold uppercase tracking-wider text-accent mb-2">Contact</span>
+        <h1 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-ink mb-3">Get in Touch</h1>
+        <p class="text-base text-gray-600 mb-8">
+          Have a question about moving to Canberra, want to suggest a guide for ANU/UC/CIT students, or spotted an update we should make? Send us a message below.
+        </p>
+
+        <div class="bg-white border border-border rounded-2xl p-6 sm:p-8 shadow-sm">
+          <form id="contact-form" onsubmit="handleContact(event)" class="space-y-5">
+            <div>
+              <label for="contact-name" class="block text-sm font-semibold text-ink mb-1.5">Your Name</label>
+              <input type="text" id="contact-name" required placeholder="e.g. Priya Sharma" class="w-full px-4 py-2.5 rounded-xl border border-border bg-canvas text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand" />
+            </div>
+            <div>
+              <label for="contact-email" class="block text-sm font-semibold text-ink mb-1.5">Email Address</label>
+              <input type="email" id="contact-email" required placeholder="priya@example.com" class="w-full px-4 py-2.5 rounded-xl border border-border bg-canvas text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand" />
+            </div>
+            <div>
+              <label for="contact-topic" class="block text-sm font-semibold text-ink mb-1.5">Topic</label>
+              <select id="contact-topic" class="w-full px-4 py-2.5 rounded-xl border border-border bg-canvas text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand">
+                <option>Suggest a student guide topic</option>
+                <option>Report an update or correction</option>
+                <option>Suburb or housing question</option>
+                <option>Advertising / feedback</option>
+              </select>
+            </div>
+            <div>
+              <label for="contact-message" class="block text-sm font-semibold text-ink mb-1.5">Message</label>
+              <textarea id="contact-message" rows="5" required placeholder="Write your message here..." class="w-full px-4 py-2.5 rounded-xl border border-border bg-canvas text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand"></textarea>
+            </div>
+            <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-xl text-sm font-bold text-white bg-brand hover:bg-brand-hover transition-colors shadow-sm">
+              Send Message
+            </button>
+          </form>
+
+          <div id="contact-confirmation" class="hidden mt-6 p-4 rounded-xl bg-brand-light border border-brand/20 text-sm text-brand font-semibold">
+            Thank you! Your message has been received by our editorial team.
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== VIEW 5: PRIVACY POLICY ==================== -->
+    <div id="view-privacy" class="view-section">
+      <section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <button onclick="navigateTo('home')" class="inline-flex items-center text-sm font-semibold text-brand hover:text-brand-hover mb-6">&larr; Back to Home</button>
+        <span class="block text-xs font-bold uppercase tracking-wider text-accent mb-2">Legal</span>
+        <h1 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-ink mb-2">Privacy Policy</h1>
+        <p class="text-sm text-gray-500 mb-8">Last updated: December 2026</p>
+
+        <div class="article-body">
+          <p>
+            At <strong>Moving to Canberra</strong>, we value your privacy and strive to be transparent about how data is handled when you browse our guides.
+          </p>
+
+          <h2>1. Cookies &amp; Web Beacons</h2>
+          <p>
+            Like most websites, Moving to Canberra uses cookies to remember visitor preferences, measure page performance, and understand which articles are most helpful. You can disable cookies anytime through your browser settings.
+          </p>
+
+          <h2>2. Google AdSense &amp; DoubleClick Cookie Disclosure</h2>
+          <p>
+            We may partner with <strong>Google AdSense</strong> and other third-party advertising vendors to display ads on our site.
+          </p>
+          <ul>
+            <li>Third-party vendors, including Google, use cookies (such as the DoubleClick DART cookie) to serve ads based on a user's prior visits to this website or other websites on the internet.</li>
+            <li>Google's use of advertising cookies enables it and its partners to serve personalised ads to visitors based on their browsing across the web.</li>
+            <li>You may opt out of personalised advertising by visiting <strong>Google Ads Settings</strong> (<a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-brand underline">adssettings.google.com</a>) or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" class="text-brand underline">aboutads.info/choices</a>.</li>
+          </ul>
+
+          <h2>3. Analytics</h2>
+          <p>
+            We may use standard website analytics to gather aggregated, non-personally identifiable information such as browser type, device category, referring pages, and reading time to improve our Canberra guides.
+          </p>
+
+          <h2>4. Contact Forms &amp; Newsletter</h2>
+          <p>
+            If you submit your name or email address via our Contact form or Newsletter signup, we use that information strictly to respond to your message or deliver updates you opted into. We never sell or rent your email address to third parties.
+          </p>
+
+          <h2>5. Contact</h2>
+          <p>
+            Questions regarding this Privacy Policy can be sent via our <button onclick="navigateTo('contact')" class="text-brand font-semibold underline">Contact page</button>.
+          </p>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-white border-t border-border mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <div class="font-display text-lg font-extrabold text-ink">Moving to <span class="text-brand">Canberra</span></div>
+          <p class="text-sm text-gray-500 mt-1">Independent guides for international students &amp; newcomers in the ACT.</p>
+        </div>
+        <nav class="flex flex-wrap gap-5 text-sm font-medium text-gray-600" aria-label="Footer navigation">
+          <button onclick="navigateTo('home')" class="hover:text-brand transition-colors">Home</button>
+          <button onclick="navigateTo('about')" class="hover:text-brand transition-colors">About</button>
+          <button onclick="navigateTo('contact')" class="hover:text-brand transition-colors">Contact</button>
+          <button onclick="navigateTo('privacy')" class="hover:text-brand transition-colors">Privacy Policy</button>
+        </nav>
+      </div>
+
+      <div class="border-t border-border mt-8 pt-6 space-y-3 text-xs text-gray-500">
+        <p class="leading-relaxed">
+          <strong>Disclaimer:</strong> Information on Moving to Canberra is provided for general educational guidance only and does not constitute migration, legal, or financial advice. Always check official Australian Department of Home Affairs and ACT Government (Access Canberra) websites for current visa conditions, work-hour limits, and fee schedules.
+        </p>
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pt-2">
+          <p>&copy; 2026 Moving to Canberra. All rights reserved.</p>
+          <div class="flex items-center gap-4 font-medium">
+            <a href="#" onclick="event.preventDefault()" class="hover:text-brand transition-colors">Instagram</a>
+            <a href="#" onclick="event.preventDefault()" class="hover:text-brand transition-colors">YouTube</a>
+            <a href="#" onclick="event.preventDefault()" class="hover:text-brand transition-colors">TikTok</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script>
+    // Helper: crisp inline SVG thumbnails (no external image failures)
+    function createSvgBanner(bg1, bg2, accentColor, label, iconPath) {
+      return `
+        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" class="w-full h-full block" role="img" aria-label="${label}">
+          <defs>
+            <linearGradient id="g-${label.replace(/\W+/g,'')}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${bg1}" />
+              <stop offset="100%" stop-color="${bg2}" />
+            </linearGradient>
+          </defs>
+          <rect width="640" height="360" fill="url(#g-${label.replace(/\W+/g,'')})" />
+          <circle cx="540" cy="70" r="140" fill="${accentColor}" opacity="0.16" />
+          <circle cx="90" cy="320" r="110" fill="#ffffff" opacity="0.06" />
+          <g transform="translate(272, 112)">
+            <rect width="96" height="96" rx="22" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.28)" stroke-width="2" />
+            <svg x="24" y="24" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              ${iconPath}
+            </svg>
+          </g>
+          <text x="320" y="256" text-anchor="middle" fill="rgba(255,255,255,0.92)" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="18" font-weight="700" letter-spacing="0.06em">${label.toUpperCase()}</text>
+        </svg>
+      `;
+    }
+
+    const IN_ARTICLE_AD = `
+      <div class="ad-slot rounded-xl p-5 my-8 text-center">
+        <span class="block text-[10px] font-bold uppercase tracking-widest text-gray-500 mb-1">Advertisement</span>
+        <span class="text-xs font-medium text-gray-600">In-Article Responsive Ad Slot</span>
+      </div>
+    `;
+
+    // 6 Complete Practical Articles tailored for International Students & Newcomers
+    const ARTICLES = [
+      {
+        id: 'complete-student-guide-2027',
+        title: 'The Complete International Student Guide to Moving to Canberra (2027)',
+        category: 'First Week Essentials',
+        date: 'December 20, 2026',
+        readTime: '9 min read',
+        excerpt: 'Everything international students need before landing in Canberra: campuses, visas, accommodation, MyWay+, part-time work, and winter prep.',
+        art: createSvgBanner('#1B4332', '#0F291E', '#D97706', '2027 Student Guide', '<path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>'),
+        content: `
+          <p>Welcome to Australia's bush capital! Canberra is one of the safest, cleanest, and most student-friendly cities in the country—home to the <strong>Australian National University (ANU)</strong>, <strong>University of Canberra (UC)</strong>, <strong>Canberra Institute of Technology (CIT)</strong>, and <strong>UNSW Canberra</strong>.</p>
+          <p>Unlike Sydney or Melbourne, Canberra is quieter, greener, and faster to commute across. That said, arriving prepared makes your first semester dramatically easier.</p>
+
+          <h2>1. Before You Fly: Documents &amp; Arrivals</h2>
+          <ul>
+            <li><strong>CoE &amp; Visa Grant Notice:</strong> Keep printed and offline digital copies of your Confirmation of Enrolment (CoE), passport, OSHC (Overseas Student Health Cover) policy, and accommodation booking.</li>
+            <li><strong>Airport Arrival:</strong> Canberra Airport (CBR) is only 15–20 minutes from Civic. You can take a Rapid bus (R3), taxi, or rideshare directly into town.</li>
+            <li><strong>Temporary Accommodation:</strong> If you haven't locked in a long-term sharehouse, book 1–2 weeks of temporary housing so you can inspect rentals <em>in person</em> and avoid online scams.</li>
+          </ul>
+
+          ${IN_ARTICLE_AD}
+
+          <h2>2. Understanding Canberra's Town Centres</h2>
+          <p>Canberra is planned around separate hubs connected by parkways, Rapid buses, and the light rail. Your campus should guide where you live:</p>
+          <ul>
+            <li><strong>ANU:</strong> Best suited to Acton, Turner, Braddon, or the Light Rail corridor (Dickson, Lyneham, Gungahlin).</li>
+            <li><strong>UC &amp; CIT Bruce:</strong> Bruce, Belconnen Town Centre, and Kaleen make daily walks or quick bus trips effortless.</li>
+            <li><strong>CIT Reid &amp; UNSW Canberra:</strong> Civic, Reid, Braddon, and Campbell keep your commute under 15 minutes.</li>
+          </ul>
+
+          <div class="bg-brand-light border-l-4 border-brand rounded-r-xl p-5 my-6">
+            <h3 class="!mt-0 text-brand">Golden Rule for First-Time Students</h3>
+            <p class="!mb-0 text-sm text-ink">Never pay a bond or rent for a sharehouse you haven't physically inspected (or had a trusted friend inspect on video call). Always verify that bonds are lodged with the <strong>ACT Rental Bonds Office</strong>.</p>
+          </div>
+
+          <h2>3. Settling In: First 7 Days</h2>
+          <p>Set up your <strong>MyWay+</strong> concession transport card, buy an Australian SIM card, open a student bank account (with $0 monthly fees), and apply for your free <strong>Tax File Number (TFN)</strong> online from the ATO so you are ready to work part-time.</p>
+        `
+      },
+      {
+        id: 'best-suburbs-for-students',
+        title: 'Best Canberra Suburbs for Students: Acton, Belconnen, Civic & Bruce',
+        category: 'Suburbs & Housing',
+        date: 'December 15, 2026',
+        readTime: '7 min read',
+        excerpt: 'Compare student-friendly suburbs near ANU, UC, and CIT—covering rent ranges, MyWay+ bus/light rail commutes, and sharehouse tips.',
+        art: createSvgBanner('#2D6A4F', '#1B4332', '#F59E0B', 'Student Suburbs', '<path d="M3 9.75L12 3l9 6.75V20a1 1 0 01-1 1h-5.5v-6h-5v6H4a1 1 0 01-1-1V9.75z"/>'),
+        content: `
+          <p>Picking the right suburb in Canberra can save you hours of commuting and over $80 a week in rent. Below is an honest breakdown of the top four student areas, plus how they connect via <strong>MyWay+</strong> buses and light rail.</p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Suburb</th>
+                <th>Best For</th>
+                <th>Typical Sharehouse Room</th>
+                <th>Transport Highlight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Acton</strong></td>
+                <td>ANU students</td>
+                <td>$280–$360 / wk</td>
+                <td>Walk to lectures &amp; Civic</td>
+              </tr>
+              <tr>
+                <td><strong>Civic / Braddon</strong></td>
+                <td>ANU, CIT Reid, UNSW</td>
+                <td>$290–$380 / wk</td>
+                <td>Light rail hub &amp; nightlife</td>
+              </tr>
+              <tr>
+                <td><strong>Bruce</strong></td>
+                <td>UC &amp; CIT Bruce</td>
+                <td>$220–$290 / wk</td>
+                <td>Walk to campus &amp; R2/R4 buses</td>
+              </tr>
+              <tr>
+                <td><strong>Belconnen</strong></td>
+                <td>UC, CIT, budget savers</td>
+                <td>$200–$270 / wk</td>
+                <td>Major bus interchange &amp; Westfield</td>
+              </tr>
+            </tbody>
+          </table>
+
+          ${IN_ARTICLE_AD}
+
+          <h2>Sharehouse Tips for International Students</h2>
+          <ul>
+            <li><strong>Ask about heating &amp; bills:</strong> In winter, electricity/gas bills spike. Confirm whether utilities and NBN internet are included in your weekly rent.</li>
+            <li><strong>Check insulation:</strong> Look for reverse-cycle air conditioning, heavy curtains, and double-glazed windows where possible.</li>
+            <li><strong>Use trusted platforms:</strong> University housing noticeboards, Flatmates.com.au, and official student accommodation (like UniLodge or on-campus halls) are safest.</li>
+          </ul>
+        `
+      },
+      {
+        id: 'part-time-jobs-canberra',
+        title: 'Finding Part-Time Jobs in Canberra as an International Student',
+        category: 'Cost & Jobs',
+        date: 'December 10, 2026',
+        readTime: '6 min read',
+        excerpt: 'How to land hospitality, retail, and campus jobs in Canberra—covering TFN, RSA certification, resumes, and student visa work rights.',
+        art: createSvgBanner('#B45309', '#78350F', '#FDE68A', 'Jobs & Income', '<rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/>'),
+        content: `
+          <p>Canberra has one of the lowest unemployment rates and highest minimum/casual wage structures in Australia. For international students, part-time work is a realistic way to cover groceries, transport, and part of your rent.</p>
+
+          <h2>1. Know Your Visa Work Rights &amp; Essentials</h2>
+          <ul>
+            <li><strong>Work-Hour Limits:</strong> Always verify your exact current fortnightly work-hour cap on the <em>Department of Home Affairs</em> website (during semester vs unlimited hours during scheduled course breaks).</li>
+            <li><strong>Tax File Number (TFN):</strong> Apply free on the ATO website as soon as you arrive so you are taxed correctly at the standard resident rate.</li>
+            <li><strong>RSA Certificate:</strong> If you want café, bar, or restaurant shifts serving alcohol, complete an ACT-recognised <strong>Responsible Service of Alcohol (RSA)</strong> course online or in person.</li>
+          </ul>
+
+          ${IN_ARTICLE_AD}
+
+          <h2>2. Best Places to Find Casual Shifts</h2>
+          <ul>
+            <li><strong>Hospitality Hubs:</strong> Braddon (Lonsdale Street), Civic, Kingston Foreshore, Belconnen Westfield, and Dickson (great for late-night dining shifts).</li>
+            <li><strong>Retail &amp; Supermarkets:</strong> Coles, Woolworths, Aldi, Kmart, and JB Hi-Fi regularly hire before semester peaks and December holidays.</li>
+            <li><strong>On-Campus Roles:</strong> Library assistants, campus cafés, student ambassadors, and research admin roles—check your university's career portal weekly.</li>
+          </ul>
+
+          <div class="bg-accent-light/70 border-l-4 border-accent rounded-r-xl p-5 my-6">
+            <h3 class="!mt-0 text-accent-hover">Resume Tip</h3>
+            <p class="!mb-0 text-sm text-ink">Keep your Australian resume to <strong>1–2 pages</strong> without a photo, date of birth, or marital status. Highlight your availability clearly—employers love students who can work weekends and weekday mornings.</p>
+          </div>
+        `
+      },
+      {
+        id: 'student-cost-of-living',
+        title: 'Canberra Cost of Living Breakdown for Students (Rent, Food & Transport)',
+        category: 'Cost & Jobs',
+        date: 'December 4, 2026',
+        readTime: '6 min read',
+        excerpt: 'A realistic weekly budget table comparing on-campus vs sharehouse living, groceries, utilities, mobile plans, and MyWay+ concession fares.',
+        art: createSvgBanner('#1F2937', '#1B4332', '#D97706', 'Cost Breakdown', '<line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>'),
+        content: `
+          <p>Budgeting realistically before arriving in Canberra takes away financial stress during exams. Below is a practical <strong>weekly</strong> estimate for a single international student in 2026–2027.</p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Expense Category</th>
+                <th>Sharehouse (Budget)</th>
+                <th>On-Campus / Studio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Rent</strong></td>
+                <td>$210–$280 / wk</td>
+                <td>$340–$460 / wk</td>
+              </tr>
+              <tr>
+                <td><strong>Groceries (cooking at home)</strong></td>
+                <td>$85–$120 / wk</td>
+                <td>$85–$120 / wk</td>
+              </tr>
+              <tr>
+                <td><strong>Utilities &amp; Internet</strong></td>
+                <td>$25–$45 / wk</td>
+                <td>Often included</td>
+              </tr>
+              <tr>
+                <td><strong>MyWay+ Transport (Concession)</strong></td>
+                <td>$15–$30 / wk</td>
+                <td>$10–$20 / wk</td>
+              </tr>
+              <tr>
+                <td><strong>Mobile SIM Plan</strong></td>
+                <td>$8–$12 / wk</td>
+                <td>$8–$12 / wk</td>
+              </tr>
+              <tr>
+                <td><strong>Estimated Total</strong></td>
+                <td><strong>$343–$487 / wk</strong></td>
+                <td><strong>$443–$612+ / wk</strong></td>
+              </tr>
+            </tbody>
+          </table>
+
+          ${IN_ARTICLE_AD}
+
+          <h2>Smart Ways to Save Money in Canberra</h2>
+          <ul>
+            <li><strong>Shop at Aldi &amp; Farmers Markets:</strong> Aldi cuts weekly grocery bills significantly, and Saturday's Capital Region Farmers Market (EPIC) is ideal for fresh produce.</li>
+            <li><strong>Use Student Discounts:</strong> Always carry your university ID for cheaper cinema tickets, gym memberships, software, and MyWay+ concession fares.</li>
+            <li><strong>Second-hand Furniture:</strong> Check Facebook Marketplace and university buy/swap groups at the end of semester—leaving students often give away desks, lamps, and kitchenware cheaply.</li>
+          </ul>
+        `
+      },
+      {
+        id: 'first-week-checklist',
+        title: 'Your First Week Checklist: MyWay+, SIM Cards, Bank Accounts & Medicare/OSHC',
+        category: 'First Week Essentials',
+        date: 'November 27, 2026',
+        readTime: '5 min read',
+        excerpt: 'The exact step-by-step order to knock out your essential Canberra arrival admin in your first 7 days without stress.',
+        art: createSvgBanner('#1B4332', '#2D6A4F', '#F59E0B', 'First Week Checklist', '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>'),
+        content: `
+          <p>Landing in a new country is exciting—and exhausting. Follow this simple day-by-day checklist to get your essentials active fast.</p>
+
+          <ol>
+            <li><strong>Day 1 — Buy a Prepaid Australian SIM:</strong> Grab a cheap prepaid eSIM or physical SIM (Boost, Aldi Mobile, Optus, Telstra, or Vodafone) so you have data for maps and banking codes.</li>
+            <li><strong>Day 2 — Set Up MyWay+ &amp; Concession Fares:</strong> Transport Canberra runs on <strong>MyWay+</strong>. Link your student ID to qualify for discounted concession fares on buses and light rail.</li>
+            <li><strong>Day 3 — Activate Your Bank Account:</strong> Visit a local branch (CommBank, ANZ, Westpac, or NAB) with your passport and CoE to verify your student fee-free account and pick up your debit card.</li>
+            <li><strong>Day 4 — Activate Your OSHC Card:</strong> Download your insurer's app (Bupa, Allianz, Medibank, etc.) and locate the nearest bulk-billing/OSHC-partnered medical centre near your suburb or campus.</li>
+            <li><strong>Day 5 — Apply for a Tax File Number (TFN):</strong> Takes 15 minutes online at ato.gov.au once your passport has been scanned at Australian immigration.</li>
+            <li><strong>Day 6 — Attend Campus Orientation:</strong> Grab free stationery, join student clubs, and meet your faculty mentors.</li>
+          </ol>
+
+          ${IN_ARTICLE_AD}
+
+          <p>Once these six items are ticked off, you'll feel settled enough to explore Lake Burley Griffin, Mount Ainslie, and Canberra's weekend cafés.</p>
+        `
+      },
+      {
+        id: 'surviving-canberra-winter',
+        title: 'Surviving Your First Canberra Winter: Heating, Clothing & Student Tips',
+        category: 'Student Life',
+        date: 'November 19, 2026',
+        readTime: '5 min read',
+        excerpt: 'If you are coming from a tropical or warm climate, Canberra winter mornings below 0°C can be a shock. Here is how to stay warm cheaply.',
+        art: createSvgBanner('#334155', '#1B4332', '#F59E0B', 'Winter Survival', '<path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>'),
+        content: `
+          <p>One of the biggest surprises for international students moving to Canberra is how cold <strong>May through September</strong> gets. Overnight frosts drop to <strong>-2°C to -5°C</strong>, and crisp morning fog is part of daily life.</p>
+
+          <h2>1. Dress in Layers (Not Just One Heavy Coat)</h2>
+          <p>Buildings, buses, and lecture halls are well-heated, so layering lets you adjust comfortably all day:</p>
+          <ul>
+            <li><strong>Base Layer:</strong> Thermal tops and leggings (Uniqlo Heattech is a student favourite in Civic!).</li>
+            <li><strong>Mid Layer:</strong> A warm fleece, hoodie, or wool jumper.</li>
+            <li><strong>Outer Layer:</strong> A windproof puffer jacket, beanie, scarf, and gloves for early 8 AM bus waits.</li>
+          </ul>
+
+          ${IN_ARTICLE_AD}
+
+          <h2>2. Keep Your Room Warm Without Huge Power Bills</h2>
+          <ul>
+            <li><strong>Electric Blankets:</strong> Far cheaper to run overnight than leaving a space heater blasting for 8 hours.</li>
+            <li><strong>Seal Draughts:</strong> Roll up a towel or buy a $10 door snake to block freezing air coming under bedroom doors.</li>
+            <li><strong>Catch the Afternoon Sun:</strong> Open blinds on sunny north-facing windows during the day (Canberra winters are very sunny!) and close curtains as soon as the sun sets around 5 PM to trap warmth inside.</li>
+          </ul>
+
+          <div class="bg-brand-light border-l-4 border-brand rounded-r-xl p-5 my-6">
+            <h3 class="!mt-0 text-brand">Best Part of Canberra Winter</h3>
+            <p class="!mb-0 text-sm text-ink">Canberra winter afternoons are often bright, blue-sky, and crisp—perfect for hot chocolate in Braddon or a weekend day trip to see real snow at Thredbo or Perisher in the Snowy Mountains!</p>
+          </div>
+        `
+      }
+    ];
+
+    // Initialize on load
+    document.addEventListener('DOMContentLoaded', () => {
+      renderArticles('All');
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      if (menuBtn) {
+        menuBtn.addEventListener('click', () => {
+          const menu = document.getElementById('mobile-menu');
+          toggleMobileMenu(menu.classList.contains('hidden'));
+        });
+      }
+    });
+
+    function toggleMobileMenu(show) {
+      const menu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('icon-open');
+      const closeIcon = document.getElementById('icon-close');
+      const btn = document.getElementById('mobile-menu-btn');
+      menu.classList.toggle('hidden', !show);
+      openIcon.classList.toggle('hidden', show);
+      closeIcon.classList.toggle('hidden', !show);
+      btn.setAttribute('aria-expanded', String(show));
+    }
+
+    // SPA View Switcher
+    function navigateTo(viewName) {
+      document.querySelectorAll('.view-section').forEach(sec => sec.classList.remove('active'));
+      const target = document.getElementById(`view-${viewName}`);
+      if (target) target.classList.add('active');
+
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        if (btn.dataset.nav === viewName) {
+          btn.classList.add('text-brand', 'bg-brand-light', 'font-semibold');
+          btn.classList.remove('text-ink/80', 'font-medium');
+        } else {
+          btn.classList.remove('text-brand', 'bg-brand-light', 'font-semibold');
+          btn.classList.add('text-ink/80', 'font-medium');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterFromNav(category) {
+      navigateTo('home');
+      filterArticles(category);
+      setTimeout(() => {
+        const anchor = document.getElementById('articles-anchor');
+        if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 100);
+    }
+
+    // Category Filtering
+    function filterArticles(category) {
+      document.querySelectorAll('.cat-tab').forEach(tab => {
+        if (tab.dataset.cat === category) {
+          tab.className = 'cat-tab px-4 py-2 rounded-full text-sm font-semibold bg-brand text-white shadow-sm transition-colors';
+        } else {
+          tab.className = 'cat-tab px-4 py-2 rounded-full text-sm font-medium bg-white border border-border text-ink hover:border-brand/40 hover:text-brand transition-colors';
+        }
+      });
+      renderArticles(category);
+    }
+
+    function renderArticles(category) {
+      const grid = document.getElementById('articles-grid');
+      const countBadge = document.getElementById('article-count');
+      if (!grid) return;
+
+      const filtered = category === 'All'
+        ? ARTICLES
+        : ARTICLES.filter(a => a.category === category);
+
+      if (countBadge) {
+        countBadge.textContent = `${filtered.length} ${filtered.length === 1 ? 'Article' : 'Articles'}`;
+      }
+
+      grid.innerHTML = filtered.map(article => `
+        <article class="bg-white border border-border rounded-2xl overflow-hidden flex flex-col hover:border-brand/40 hover:shadow-md transition-all group cursor-pointer" onclick="openArticle('${article.id}')">
+          <div class="aspect-[16/9] overflow-hidden bg-brand">
+            ${article.art}
+          </div>
+          <div class="p-5 sm:p-6 flex flex-col flex-grow">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-brand-light text-brand">
+                ${article.category}
+              </span>
+              <span class="text-xs text-gray-400 font-medium">${article.readTime}</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-ink leading-snug mb-2 group-hover:text-brand transition-colors">
+              ${article.title}
+            </h3>
+            <p class="text-sm text-gray-600 leading-relaxed mb-4 flex-grow">
+              ${article.excerpt}
+            </p>
+            <div class="flex items-center justify-between pt-3 border-t border-border/70 text-xs">
+              <span class="text-gray-400">${article.date}</span>
+              <span class="font-bold text-brand group-hover:translate-x-1 transition-transform">Read Guide &rarr;</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Open Full Article Reader View
+    function openArticle(articleId) {
+      const article = ARTICLES.find(a => a.id === articleId);
+      if (!article) return;
+
+      document.getElementById('article-breadcrumbs').innerHTML = `
+        <button onclick="navigateTo('home')" class="hover:text-brand">Home</button>
+        <span class="mx-1.5">/</span>
+        <span>${article.category}</span>
+      `;
+      document.getElementById('article-category').textContent = article.category;
+      document.getElementById('article-title').textContent = article.title;
+      document.getElementById('article-excerpt').textContent = article.excerpt;
+      document.getElementById('article-date').textContent = article.date;
+      document.getElementById('article-readtime').textContent = article.readTime;
+      document.getElementById('article-hero-art').innerHTML = article.art;
+      document.getElementById('article-content').innerHTML = article.content;
+
+      const related = ARTICLES.filter(a => a.id !== articleId).slice(0, 2);
+      document.getElementById('related-articles').innerHTML = related.map(rel => `
+        <div onclick="openArticle('${rel.id}')" class="bg-white border border-border rounded-xl p-5 cursor-pointer hover:border-brand/40 hover:shadow-sm transition-all">
+          <span class="text-[11px] font-bold text-accent uppercase tracking-wide">${rel.category}</span>
+          <h3 class="font-display text-base font-bold text-ink mt-1 mb-2 leading-snug">${rel.title}</h3>
+          <span class="text-xs text-gray-500">${rel.date} &bull; ${rel.readTime}</span>
+        </div>
+      `).join('');
+
+      navigateTo('article');
+    }
+
+    // Newsletter Signup
+    function handleNewsletter(event) {
+      event.preventDefault();
+      const input = document.getElementById('newsletter-email');
+      const msg = document.getElementById('newsletter-msg');
+      if (input.value.trim()) {
+        msg.classList.remove('hidden');
+        input.value = '';
+      }
+    }
+
+    // Contact Form Submission
+    function handleContact(event) {
+      event.preventDefault();
+      document.getElementById('contact-confirmation').classList.remove('hidden');
+      document.getElementById('contact-form').reset();
+    }
+  </script>
+</body>
+</html>
